@@ -1,0 +1,141 @@
+{
+  "portfolio_name": "Yubi Fixed-Income Evaluation Portfolio",
+  "bonds": [
+    {
+      "bond_id": "YUBI-CORP-30360",
+      "issuer": "Yubi Infrastructure Ltd",
+      "issue_date": "2024-01-15",
+      "settlement_date": "2026-01-15",
+      "maturity_date": "2031-01-15",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0750",
+      "frequency": 2,
+      "day_count": "30/360",
+      "market_yield": "0.0750",
+      "demand_shock": {
+        "base_quantity": "10000",
+        "shocked_quantity": "9650",
+        "shocked_yield": "0.0700"
+      }
+    },
+    {
+      "bond_id": "YUBI-NCD-ACT365",
+      "issuer": "Yubi Capital Markets",
+      "issue_date": "2024-05-10",
+      "settlement_date": "2026-08-22",
+      "maturity_date": "2029-05-10",
+      "face_value": "100000.00",
+      "coupon_rate": "0.0875",
+      "frequency": 2,
+      "day_count": "ACT/365",
+      "market_yield": "0.0825",
+      "demand_shock": {
+        "base_quantity": "2500",
+        "shocked_quantity": "2680",
+        "shocked_yield": "0.0875"
+      }
+    },
+    {
+      "bond_id": "YUBI-FRN-ACT360",
+      "issuer": "Yubi Treasury Trust",
+      "issue_date": "2025-03-31",
+      "settlement_date": "2026-05-15",
+      "maturity_date": "2028-03-31",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0640",
+      "frequency": 4,
+      "day_count": "ACT/360",
+      "market_clean_price": "982.50",
+      "demand_shock": {
+        "base_quantity": "5000",
+        "shocked_quantity": "5320",
+        "shocked_yield": "0.0780"
+      }
+    },
+    {
+      "bond_id": "YUBI-MTH-ACT365",
+      "issuer": "Yubi Retail Debenture",
+      "issue_date": "2025-01-31",
+      "settlement_date": "2026-06-15",
+      "maturity_date": "2028-01-31",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0900",
+      "frequency": 12,
+      "day_count": "ACT/365",
+      "market_yield": "0.0860",
+      "demand_shock": {
+        "base_quantity": "8000",
+        "shocked_quantity": "7820",
+        "shocked_yield": "0.0810"
+      }
+    },
+    {
+      "bond_id": "YUBI-LEAP-30360",
+      "issuer": "Yubi Sovereign Series",
+      "issue_date": "2024-02-29",
+      "settlement_date": "2026-04-10",
+      "maturity_date": "2032-02-29",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0720",
+      "frequency": 1,
+      "day_count": "30/360",
+      "market_yield": "0.0685",
+      "demand_shock": {
+        "base_quantity": "4000",
+        "shocked_quantity": "4280",
+        "shocked_yield": "0.0735"
+      }
+    },
+    {
+      "bond_id": "YUBI-STUB-ACT365",
+      "issuer": "Yubi Short Stub Issue",
+      "issue_date": "2026-02-10",
+      "settlement_date": "2026-04-01",
+      "maturity_date": "2029-06-15",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0800",
+      "frequency": 2,
+      "day_count": "ACT/365",
+      "market_yield": "0.0790",
+      "demand_shock": {
+        "base_quantity": "3000",
+        "shocked_quantity": "3090",
+        "shocked_yield": "0.0840"
+      }
+    },
+    {
+      "bond_id": "YUBI-ZERO-ACT365",
+      "issuer": "Yubi Zero Strip",
+      "issue_date": "2024-07-01",
+      "settlement_date": "2026-07-01",
+      "maturity_date": "2031-07-01",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0000",
+      "frequency": 2,
+      "day_count": "ACT/365",
+      "market_yield": "0.0710",
+      "demand_shock": {
+        "base_quantity": "6000",
+        "shocked_quantity": "6540",
+        "shocked_yield": "0.0760"
+      }
+    },
+    {
+      "bond_id": "YUBI-LONG-30360",
+      "issuer": "Yubi Infra 20Y",
+      "issue_date": "2025-06-30",
+      "settlement_date": "2026-09-18",
+      "maturity_date": "2045-06-30",
+      "face_value": "1000.00",
+      "coupon_rate": "0.0950",
+      "frequency": 2,
+      "day_count": "30/360",
+      "market_yield": "0.0880",
+      "demand_shock": {
+        "base_quantity": "7500",
+        "shocked_quantity": "6850",
+        "shocked_yield": "0.0820"
+      }
+    }
+  ]
+}
